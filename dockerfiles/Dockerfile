@@ -1,4 +1,4 @@
-FROM --platform=$BUILDPLATFORM alpine:3.24.4 as alpine
+FROM --platform=$BUILDPLATFORM alpine:3.25.0 as alpine
 
 RUN apk add --no-cache \
     ca-certificates \
